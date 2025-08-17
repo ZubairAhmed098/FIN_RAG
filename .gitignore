@@ -1,0 +1,8 @@
+*.docx
+*.pdf
+.env
+my_env/
+pages_bkp/
+vectorstores/
+*.bkp
+__pycache__/
